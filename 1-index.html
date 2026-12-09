@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hisham Hasabo | Flutter Developer</title>
+<meta name="description" content="Hisham Hasabo is a Flutter developer in Mansoura, Egypt. Computer engineering student building Android and iOS apps with Dart, Bloc/Cubit, Supabase and Firebase.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f7f4ee">
+<meta property="og:title" content="Hisham Hasabo | Flutter Developer">
+<meta property="og:description" content="Flutter apps that hold up outside the demo. Android and iOS, Arabic and English.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316140f'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='26' font-weight='700' fill='%23f7f4ee' text-anchor='middle'%3EHH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>
+  /* set the theme before first paint so there is no flash */
+  (function () {
+    document.documentElement.classList.add('js');
+    var t = null;
+    try { t = localStorage.getItem('hh-theme'); } catch (e) {}
+    if (t !== 'dark' && t !== 'light') {
+      t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">HH</span>
+      <span class="brand-name">Hisham Hasabo</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education"><span class="nav-full">Education</span><span class="nav-short" aria-hidden="true">Study</span><span class="sr-only">Education</span></a>
+      <a href="#freelance"><span class="nav-full">Freelance</span><span class="nav-short" aria-hidden="true">Hire</span><span class="sr-only">Freelance</span></a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.6 8.6 0 1 0 10.4 10.4z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow mono">Flutter developer · Mansoura, Egypt</p>
+        <h1>Flutter apps that hold up outside the demo.</h1>
+        <p class="hero-lede">I'm Hisham, a fourth-year computer engineering student. I build Android and iOS apps with real API calls, state you can follow, and interfaces that work in Arabic and English.</p>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Open to junior roles and internships</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#work">See the work</a>
+          <a class="btn btn-ghost" href="mailto:hishamhasabo17@gmail.com">Email me</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <div class="photo-frame">
+          <img src="photo.jpg" alt="Hisham Hasabo" width="900" height="1125" decoding="async">
+        </div>
+        <figcaption class="mono">Flutter · Dart · Supabase · Firebase</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap">
+      <dl class="stats">
+        <div class="stat"><dt class="mono">Apps built</dt><dd>5</dd></div>
+        <div class="stat"><dt class="mono">Top contributor, AURA</dt><dd>29<span>commits</span></dd></div>
+        <div class="stat"><dt class="mono">ITI Flutter training</dt><dd>120<span>hours</span></dd></div>
+        <div class="stat"><dt class="mono">Interfaces</dt><dd>AR<span>+ EN</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <div class="wrap strip-inner mono">
+      <span>Flutter</span><span>Dart</span><span>Bloc / Cubit</span><span>REST APIs</span><span>Supabase</span><span>Firebase</span><span>Stripe</span><span>Git</span>
+    </div>
+  </div>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="label mono">Selected work</p>
+        <h2>Five Flutter apps: two team projects, two solo builds, one still in progress.</h2>
+      </header>
+
+      <div class="projects">
+
+        <article class="card card-wide reveal">
+          <div class="card-lead">
+            <div class="card-top">
+              <p class="card-index mono">01</p>
+              <p class="tag">Personal project</p>
+            </div>
+            <h3>Storey</h3>
+            <p class="card-lede">A bookstore app with a real backend: sign up, browse the shelves, add to a cart and check out, in Arabic or English.</p>
+            <p class="card-links"><a class="link-arrow" href="https://github.com/hishamhasabo17/storey-flutter-app" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true">↗</span></a></p>
+          </div>
+          <div class="card-body">
+            <ul class="bullets">
+              <li>Supabase for auth, Postgres and an Edge Function that creates Stripe test payments.</li>
+              <li>Arabic (RTL) and English, light and dark themes, from one codebase.</li>
+              <li>Unit and widget tests around the auth flow and the cart.</li>
+            </ul>
+            <ul class="chips" aria-label="Stack">
+              <li>Flutter</li><li>Supabase</li><li>Postgres</li><li>Edge Functions</li><li>Stripe</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top">
+            <p class="card-index mono">02</p>
+            <p class="tag">Team of 7 · NTI graduation project</p>
+          </div>
+          <div class="card-body">
+            <h3>AURA</h3>
+            <p class="card-lede">An e-commerce app built from a Figma design with MVVM and Cubit, by a team of seven.</p>
+            <p class="card-role"><span class="mono">My part</span>The admin section and the Cubits behind add, edit and delete product, wired to the real API. 29 commits, the most on the project.</p>
+            <ul class="chips" aria-label="Stack">
+              <li>Flutter</li><li>MVVM</li><li>Cubit</li><li>Dio</li><li>REST API</li><li>Figma</li>
+            </ul>
+            <p class="card-links"><a class="link-arrow" href="https://github.com/hishamhasabo17/AURA-E-Commerce-App" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top">
+            <p class="card-index mono">03</p>
+            <p class="tag">Solo build</p>
+          </div>
+          <div class="card-body">
+            <h3>Otlop</h3>
+            <p class="card-lede">A coffee and sweets ordering app: browse restaurants, build a cart, check out.</p>
+            <p class="card-role"><span class="mono">Detail</span>Every flow handles loading, success and error, so a slow connection never leaves a blank screen.</p>
+            <ul class="chips" aria-label="Stack">
+              <li>Flutter</li><li>Cubit</li><li>Dio</li><li>REST API</li>
+            </ul>
+            <p class="card-links"><a class="link-arrow" href="https://github.com/hishamhasabo17/otlop-app" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top">
+            <p class="card-index mono">04</p>
+            <p class="tag">In development</p>
+          </div>
+          <div class="card-body">
+            <h3>Lamma</h3>
+            <p class="card-lede">A multiplayer quiz game in Arabic: players join a room with a code and play together in real time.</p>
+            <ul class="bullets">
+              <li>Two modes: a friends vote round, and a four-choice quiz with categories from football to movies.</li>
+              <li>Team scoring, a host flow and a countdown, on Supabase with row-level security.</li>
+            </ul>
+            <ul class="chips" aria-label="Stack">
+              <li>Flutter</li><li>Supabase</li><li>Postgres</li><li>Realtime</li>
+            </ul>
+            <p class="card-note mono">Source private while it is in development</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top">
+            <p class="card-index mono">05</p>
+            <p class="tag">Team · graduation project, in progress</p>
+          </div>
+          <div class="card-body">
+            <h3>NutriVision</h3>
+            <p class="card-lede">An AI dietary assistant: look up a food, read the nutrition, get meal suggestions.</p>
+            <p class="card-role"><span class="mono">My part</span>Three AI feature screens in Flutter.</p>
+            <ul class="chips" aria-label="Stack">
+              <li>Flutter</li><li>REST API</li>
+            </ul>
+            <p class="card-links"><a class="link-arrow" href="https://github.com/iamahmedzz8/NutriVision-Nutriai-" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="wrap about-grid">
+      <div class="about-head reveal">
+        <p class="label mono">About</p>
+        <h2>I care about the part after the demo.</h2>
+      </div>
+      <div class="about-body reveal">
+        <p>I'm Hisham Hasabo (Hesham Mahmoud Elsayed), a Flutter developer in Mansoura, Egypt, and a fourth-year computer engineering student.</p>
+        <p>I learned Flutter in three programs: ITI's 120-hour cross-platform mobile track, NTI's freelancing track, and DEPI's mobile development training. Then I kept building until the apps had logins, payments, tests and two languages.</p>
+        <p>What I care about is the unglamorous part. Where the loading state lives. What the screen does when the API fails. Whether the Arabic layout breaks the button. That is what separates an app someone can use from a demo that only runs on the developer's phone.</p>
+        <p>Right now I'm looking for a junior Flutter role or an internship, on a real codebase with code review. I take freelance work too.</p>
+        <ul class="facts">
+          <li><span class="mono">Based in</span>Mansoura, Egypt</li>
+          <li><span class="mono">Languages</span>Arabic and English</li>
+          <li><span class="mono">Studying</span>Computer engineering, fourth year</li>
+          <li><span class="mono">Graduating</span>2027 (expected)</li>
+          <li><span class="mono">Open to</span>On-site, hybrid or remote</li>
+          <li><span class="mono">Email</span>hishamhasabo17@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="label mono">Skills</p>
+        <h2>What I work with, day to day.</h2>
+      </header>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3 class="mono">Language and framework</h3>
+          <ul class="chips chips-lg"><li>Flutter</li><li>Dart</li><li>Android</li><li>iOS</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="mono">State and architecture</h3>
+          <ul class="chips chips-lg"><li>Bloc / Cubit</li><li>MVVM</li><li>State management</li><li>Feature-first structure</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="mono">Backend and data</h3>
+          <ul class="chips chips-lg"><li>REST APIs</li><li>Dio</li><li>Supabase</li><li>Firebase</li><li>Postgres</li><li>Stripe</li><li>SharedPreferences</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="mono">Quality and tools</h3>
+          <ul class="chips chips-lg"><li>Unit testing</li><li>Widget testing</li><li>Git</li><li>GitHub</li><li>Figma</li><li>RTL and Arabic UI</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="education">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="label mono">Education and training</p>
+        <h2>Where the Flutter came from.</h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="when mono">2022 – 2027<span>expected</span></p>
+          <div class="what">
+            <h3>BSc Computer Engineering</h3>
+            <p class="org">Misr Higher Institute for Engineering and Technology (MET), Mansoura</p>
+            <p>Communications and computer engineering. Fourth year now.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when mono">Jul – Aug 2026</p>
+          <div class="what">
+            <h3>Cross-platform mobile apps with Flutter</h3>
+            <p class="org">ITI, Information Technology Institute · 120 hours</p>
+            <p>UI, object-oriented Dart, navigation, reusable widgets and app architecture. Certificate earned.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when mono">Oct – Nov 2026</p>
+          <div class="what">
+            <h3>Flutter freelancing track</h3>
+            <p class="org">NTI, National Telecommunication Institute</p>
+            <p>A team of seven built AURA, the e-commerce app in the work section. I finished as the top contributor by commits.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when mono">Jul – Dec 2026</p>
+          <div class="what">
+            <h3>Mobile application development trainee</h3>
+            <p class="org">DEPI, Digital Egypt Pioneers Initiative</p>
+            <p>Hands-on Dart and Flutter work through practical projects.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="freelance">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="label mono">Freelance</p>
+        <h2>What I take on.</h2>
+      </header>
+      <div class="services">
+        <article class="service reveal">
+          <p class="card-index mono">01</p>
+          <h3>Full Flutter app</h3>
+          <p>From your design or your idea to a working Android and iOS app, with Firebase, a REST API or Supabase behind it.</p>
+        </article>
+        <article class="service reveal">
+          <p class="card-index mono">02</p>
+          <h3>Firebase sign-in and accounts</h3>
+          <p>Email and Google sign-in, account screens and the rules behind them, added to a Flutter app that already exists.</p>
+        </article>
+        <article class="service reveal">
+          <p class="card-index mono">03</p>
+          <h3>Supabase integration</h3>
+          <p>Auth, Postgres tables, policies and file storage, connected to your Flutter screens.</p>
+        </article>
+        <article class="service reveal">
+          <p class="card-index mono">04</p>
+          <h3>Flutter bug fixing</h3>
+          <p>An app that crashes, hangs or misbehaves, tracked to the cause and fixed, with a short note on what went wrong.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <div class="contact-inner reveal">
+        <p class="label mono">Contact</p>
+        <h2>Let's talk about your app.</h2>
+        <p class="contact-lede">Email or WhatsApp both reach me, in Arabic or English. I answer within a day.</p>
+        <div class="contact-mail">
+          <a class="mail" href="mailto:hishamhasabo17@gmail.com">hishamhasabo17@gmail.com</a>
+          <button class="copy" type="button" data-copy="hishamhasabo17@gmail.com">Copy</button>
+        </div>
+        <p class="copy-note mono" role="status" aria-live="polite"></p>
+        <ul class="reach">
+          <li>
+            <span class="mono">Phone</span>
+            <a href="tel:+201014525311">+20 101 452 5311</a>
+          </li>
+          <li>
+            <span class="mono">WhatsApp</span>
+            <a href="https://wa.me/201014525311" target="_blank" rel="noopener noreferrer">Message me<span aria-hidden="true">↗</span></a>
+          </li>
+        </ul>
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/hishamhasabodev/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/hishamhasabo17" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.upwork.com/freelancers/~01630edf268dbb6383" target="_blank" rel="noopener noreferrer">Upwork<span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p class="mono">© <span id="year">2026</span> Hisham Hasabo · Mansoura, Egypt</p>
+    <p class="mono">Hand-written HTML, CSS and JavaScript. No frameworks.</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
