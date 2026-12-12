@@ -242,6 +242,15 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
 .link-arrow:hover span{transform:translate(2px,-2px)}
 .card-note{margin:auto 0 0;color:var(--muted);font-size:.68rem}
 
+/* ---------- project screenshots ---------- */
+.card-shots{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,14px);
+  width:100%;max-width:37rem;min-width:0;
+}
+.card-wide .card-shots{grid-column:1/-1}
+.card-shots-pair{grid-template-columns:repeat(2,minmax(0,1fr));max-width:19rem}
+.card-shots img{width:100%;border:1px solid var(--line);border-radius:10px}
+
 /* ---------- about ---------- */
 .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,64px)}
 .about-head h2{position:sticky;top:96px;max-width:16ch}
