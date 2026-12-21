@@ -10,6 +10,16 @@
 <meta property="og:title" content="Hisham Hasabo | Flutter Developer">
 <meta property="og:description" content="Flutter apps that hold up outside the demo. Android and iOS, Arabic and English.">
 <meta property="og:type" content="profile">
+<meta property="og:url" content="https://hishamhasabo17.github.io/portfolio/">
+<meta property="og:image" content="https://hishamhasabo17.github.io/portfolio/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hisham Hasabo, Flutter developer in Mansoura, Egypt">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hishamhasabo17.github.io/portfolio/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Hisham Hasabo","jobTitle":"Flutter Developer","email":"mailto:hishamhasabo17@gmail.com","url":"https://hishamhasabo17.github.io/portfolio/","sameAs":["https://github.com/hishamhasabo17","https://www.linkedin.com/in/hishamhasabodev/"]}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316140f'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='26' font-weight='700' fill='%23f7f4ee' text-anchor='middle'%3EHH%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 <script>
@@ -38,8 +48,8 @@
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
-      <a href="#education"><span class="nav-full">Education</span><span class="nav-short" aria-hidden="true">Study</span><span class="sr-only">Education</span></a>
-      <a href="#freelance"><span class="nav-full">Freelance</span><span class="nav-short" aria-hidden="true">Hire</span><span class="sr-only">Freelance</span></a>
+      <a href="#education"><span class="nav-full">Education</span><span class="nav-short" aria-hidden="true">Study</span></a>
+      <a href="#freelance"><span class="nav-full">Freelance</span><span class="nav-short" aria-hidden="true">Hire</span></a>
       <a href="#contact">Contact</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
@@ -61,12 +71,13 @@
         <div class="hero-actions">
           <a class="btn btn-solid" href="#work">See the work</a>
           <a class="btn btn-ghost" href="mailto:hishamhasabo17@gmail.com">Email me</a>
+          <a class="btn btn-ghost" href="Hisham_Hasabo_CV.pdf" download>Download CV</a>
         </div>
       </div>
 
       <figure class="hero-figure">
         <div class="photo-frame">
-          <img src="photo.jpg" alt="Hisham Hasabo" width="900" height="1125" decoding="async">
+          <img src="photo.jpg" alt="Hisham Hasabo" width="900" height="1125" fetchpriority="high" decoding="async">
         </div>
         <figcaption class="mono">Flutter · Dart · Supabase · Firebase</figcaption>
       </figure>
@@ -74,8 +85,8 @@
 
     <div class="wrap">
       <dl class="stats">
-        <div class="stat"><dt class="mono">Apps built</dt><dd>5</dd></div>
-        <div class="stat"><dt class="mono">Top contributor, AURA</dt><dd>29<span>commits</span></dd></div>
+        <div class="stat"><dt class="mono">Flutter projects</dt><dd>5</dd></div>
+        <div class="stat"><dt class="mono">Storey tests</dt><dd>92<span>passing</span></dd></div>
         <div class="stat"><dt class="mono">ITI Flutter training</dt><dd>120<span>hours</span></dd></div>
         <div class="stat"><dt class="mono">Interfaces</dt><dd>AR<span>+ EN</span></dd></div>
       </dl>
@@ -92,7 +103,7 @@
     <div class="wrap">
       <header class="section-head reveal">
         <p class="label mono">Selected work</p>
-        <h2>Five Flutter apps: two team projects, two solo builds, one still in progress.</h2>
+        <h2>Five Flutter projects: solo builds, team work, and two still in progress.</h2>
       </header>
 
       <div class="projects">
@@ -104,17 +115,18 @@
               <p class="tag">Personal project</p>
             </div>
             <h3>Storey</h3>
-            <p class="card-lede">A bookstore app with a real backend: sign up, browse the shelves, add to a cart and check out, in Arabic or English.</p>
+            <p class="card-lede">An e-commerce app with a real backend: sign up, browse the catalogue, add to a cart and check out, in Arabic or English.</p>
             <p class="card-links"><a class="link-arrow" href="https://github.com/hishamhasabo17/storey-flutter-app" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true">↗</span></a></p>
           </div>
           <div class="card-body">
             <ul class="bullets">
               <li>Supabase for auth, Postgres and an Edge Function that creates Stripe test payments.</li>
               <li>Arabic (RTL) and English, light and dark themes, from one codebase.</li>
-              <li>Unit and widget tests around the auth flow and the cart.</li>
+              <li>Search and categories, product reviews, favorites, server-validated discount codes, cash on delivery, and order tracking with cancellation.</li>
+              <li>92 unit and widget tests cover cart and coupon maths, checkout and auth validators, and the auth, review and cart flows.</li>
             </ul>
             <ul class="chips" aria-label="Stack">
-              <li>Flutter</li><li>Supabase</li><li>Postgres</li><li>Edge Functions</li><li>Stripe</li>
+              <li>Flutter</li><li>Riverpod</li><li>GoRouter</li><li>Supabase</li><li>PostgreSQL</li><li>Edge Functions</li><li>Stripe</li>
             </ul>
           </div>
           <ul class="card-shots" aria-label="Storey screenshots">
@@ -132,9 +144,9 @@
           <div class="card-body">
             <h3>AURA</h3>
             <p class="card-lede">An e-commerce app built from a Figma design with MVVM and Cubit, by a team of seven.</p>
-            <p class="card-role"><span class="mono">My part</span>The admin section and the Cubits behind add, edit and delete product, wired to the real API. 29 commits, the most on the project.</p>
+            <p class="card-role"><span class="mono">My part</span>The admin section — dashboard, inventory with search and filter, and add/delete product wired to the live REST API through Dio; edit-product screens built to the Figma design. 54 Dart files under lib/features/admin, and 29 commits, the most on the team.</p>
             <ul class="chips" aria-label="Stack">
-              <li>Flutter</li><li>MVVM</li><li>Cubit</li><li>Dio</li><li>REST API</li><li>Figma</li>
+              <li>Flutter</li><li>MVVM</li><li>Cubit</li><li>get_it</li><li>Dio</li><li>REST API</li><li>Figma</li>
             </ul>
             <p class="card-links"><a class="link-arrow" href="https://github.com/hishamhasabo17/AURA-E-Commerce-App" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true">↗</span></a></p>
           </div>
@@ -143,11 +155,11 @@
         <article class="card reveal">
           <div class="card-top">
             <p class="card-index mono">03</p>
-            <p class="tag">Solo build</p>
+            <p class="tag">Solo practice project</p>
           </div>
           <div class="card-body">
             <h3>Otlop</h3>
-            <p class="card-lede">A coffee and sweets ordering app: browse restaurants, build a cart, check out.</p>
+            <p class="card-lede">A coffee &amp; desserts ordering app built on a course REST API: browse by category and brand, build a cart with quantities and totals.</p>
             <p class="card-role"><span class="mono">Detail</span>Every flow handles loading, success and error, so a slow connection never leaves a blank screen.</p>
             <ul class="chips" aria-label="Stack">
               <li>Flutter</li><li>Cubit</li><li>Dio</li><li>REST API</li>
@@ -173,23 +185,28 @@
               <li>Team scoring, a host flow and a countdown, on Supabase with row-level security.</li>
             </ul>
             <ul class="chips" aria-label="Stack">
-              <li>Flutter</li><li>Supabase</li><li>Postgres</li><li>Realtime</li>
+              <li>Flutter</li><li>Supabase</li><li>PostgreSQL</li><li>Realtime</li>
             </ul>
-            <p class="card-note mono">Source private while it is in development</p>
+            <p class="card-note mono">Private repository — demo available on request</p>
           </div>
         </article>
 
         <article class="card reveal">
           <div class="card-top">
             <p class="card-index mono">05</p>
-            <p class="tag">Team · graduation project, in progress</p>
+            <p class="tag">DEPI team project</p>
           </div>
           <div class="card-body">
             <h3>NutriVision</h3>
-            <p class="card-lede">An AI dietary assistant: look up a food, read the nutrition, get meal suggestions.</p>
-            <p class="card-role"><span class="mono">My part</span>Three AI feature screens in Flutter.</p>
+            <p class="card-lede">An AI dietary assistant built by a DEPI team: food lookup, nutrition tracking and AI meal guidance.</p>
+            <p class="card-role"><span class="mono">My part</span>The AI features: the NutriAI assistant, AI recommendations and AI meal planning — generate, swap and save plans — built with Firebase AI Logic (Gemini) in a BLoC/Cubit, feature-based codebase. The team project is integrated on main, with 1,498 passing tests team-wide.</p>
             <ul class="chips" aria-label="Stack">
-              <li>Flutter</li><li>REST API</li>
+              <li>Flutter</li><li>BLoC/Cubit</li><li>Firebase AI Logic</li><li>Gemini</li><li>Firestore</li>
+            </ul>
+            <ul class="card-shots" aria-label="NutriVision screenshots">
+              <li><img src="assets/project-screenshots/nutrivision-nutriai-home.webp" alt="NutriAI home screen in NutriVision, with an ask-anything prompt and suggested questions" width="390" height="874" loading="lazy" decoding="async"></li>
+              <li><img src="assets/project-screenshots/nutrivision-recommendations.webp" alt="AI Recommendations screen in NutriVision, with High Protein, Low Calorie and Muscle Gain goals and two meal cards with macros" width="390" height="874" loading="lazy" decoding="async"></li>
+              <li><img src="assets/project-screenshots/nutrivision-meal-plan.webp" alt="Your AI Meal Plan screen in NutriVision, with a daily nutrition ring of 1,350 kcal and Day 1 meals" width="390" height="874" loading="lazy" decoding="async"></li>
             </ul>
             <p class="card-links"><a class="link-arrow" href="https://github.com/iamahmedzz8/NutriVision-Nutriai-" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true">↗</span></a></p>
           </div>
@@ -206,7 +223,7 @@
         <h2>I care about the part after the demo.</h2>
       </div>
       <div class="about-body reveal">
-        <p>I'm Hisham Hasabo (Hesham Mahmoud Elsayed), a Flutter developer in Mansoura, Egypt, and a fourth-year computer engineering student.</p>
+        <p>I'm Hisham Hasabo (Hisham Mahmoud Elsayed), a Flutter developer in Mansoura, Egypt, and a fourth-year computer engineering student.</p>
         <p>I learned Flutter in three programs: ITI's 120-hour cross-platform mobile track, NTI's freelancing track, and DEPI's mobile development training. Then I kept building until the apps had logins, payments, tests and two languages.</p>
         <p>What I care about is the unglamorous part. Where the loading state lives. What the screen does when the API fails. Whether the Arabic layout breaks the button. That is what separates an app someone can use from a demo that only runs on the developer's phone.</p>
         <p>Right now I'm looking for a junior Flutter role or an internship, on a real codebase with code review. I take freelance work too.</p>
@@ -235,15 +252,15 @@
         </div>
         <div class="skill-group reveal">
           <h3 class="mono">State and architecture</h3>
-          <ul class="chips chips-lg"><li>Bloc / Cubit</li><li>MVVM</li><li>State management</li><li>Feature-first structure</li></ul>
+          <ul class="chips chips-lg"><li>Bloc / Cubit</li><li>Riverpod</li><li>MVVM</li><li>get_it</li><li>GoRouter</li><li>Feature-first structure</li></ul>
         </div>
         <div class="skill-group reveal">
           <h3 class="mono">Backend and data</h3>
-          <ul class="chips chips-lg"><li>REST APIs</li><li>Dio</li><li>Supabase</li><li>Firebase</li><li>Postgres</li><li>Stripe</li><li>SharedPreferences</li></ul>
+          <ul class="chips chips-lg"><li>REST APIs</li><li>Dio</li><li>Supabase</li><li>Firebase</li><li>PostgreSQL</li><li>Edge Functions</li><li>Row-level security</li><li>Stripe</li><li>SharedPreferences</li></ul>
         </div>
         <div class="skill-group reveal">
           <h3 class="mono">Quality and tools</h3>
-          <ul class="chips chips-lg"><li>Unit testing</li><li>Widget testing</li><li>Git</li><li>GitHub</li><li>Figma</li><li>RTL and Arabic UI</li></ul>
+          <ul class="chips chips-lg"><li>Unit testing</li><li>Widget testing</li><li>Git</li><li>GitHub</li><li>Figma</li><li>RTL and Arabic UI</li><li>intl localization</li></ul>
         </div>
       </div>
     </div>
@@ -261,8 +278,8 @@
           <p class="when mono">2022 – 2027<span>expected</span></p>
           <div class="what">
             <h3>BSc Computer Engineering</h3>
-            <p class="org">Misr Higher Institute for Engineering and Technology (MET), Mansoura</p>
-            <p>Communications and computer engineering. Fourth year now.</p>
+            <p class="org">Misr Higher Institute of Engineering and Technology (MET), Mansoura</p>
+            <p>Computer engineering. Fourth year now.</p>
           </div>
         </li>
         <li class="reveal">
@@ -274,19 +291,19 @@
           </div>
         </li>
         <li class="reveal">
-          <p class="when mono">Oct – Nov 2026</p>
-          <div class="what">
-            <h3>Flutter freelancing track</h3>
-            <p class="org">NTI, National Telecommunication Institute</p>
-            <p>A team of seven built AURA, the e-commerce app in the work section. I finished as the top contributor by commits.</p>
-          </div>
-        </li>
-        <li class="reveal">
           <p class="when mono">Jul – Dec 2026</p>
           <div class="what">
             <h3>Mobile application development trainee</h3>
             <p class="org">DEPI, Digital Egypt Pioneers Initiative</p>
             <p>Hands-on Dart and Flutter work through practical projects.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when mono">Oct – Nov 2026</p>
+          <div class="what">
+            <h3>Flutter freelancing track</h3>
+            <p class="org">NTI, National Telecommunication Institute</p>
+            <p>A team of seven built AURA, the e-commerce app in the work section. I finished as the top contributor by commits.</p>
           </div>
         </li>
       </ol>
@@ -321,6 +338,7 @@
           <p>An app that crashes, hangs or misbehaves, tracked to the cause and fixed, with a short note on what went wrong.</p>
         </article>
       </div>
+      <p class="services-cta">How it works: message me, we scope the work, I build it, and you get a clean handover. Start on <a href="https://www.upwork.com/freelancers/~01630edf268dbb6383" target="_blank" rel="noopener noreferrer">Upwork</a> or <a href="https://wa.me/201014525311" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p>
     </div>
   </section>
 
@@ -349,6 +367,7 @@
           <li><a href="https://www.linkedin.com/in/hishamhasabodev/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true">↗</span></a></li>
           <li><a href="https://github.com/hishamhasabo17" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true">↗</span></a></li>
           <li><a href="https://www.upwork.com/freelancers/~01630edf268dbb6383" target="_blank" rel="noopener noreferrer">Upwork<span aria-hidden="true">↗</span></a></li>
+          <li><a href="Hisham_Hasabo_CV.pdf" download>Download CV<span aria-hidden="true">↓</span></a></li>
         </ul>
       </div>
     </div>
