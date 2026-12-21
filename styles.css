@@ -389,3 +389,7 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
   .card,.skill-group,.service{border-color:#bbb;break-inside:avoid}
   .section{padding:18pt 0}
 }
+
+/* freelance call-to-action under the services grid */
+.services-cta{margin:22px 0 0;padding:18px 20px;background:var(--accent-wash);border:1px solid var(--line-soft);border-radius:var(--radius);color:var(--ink-2);font-size:.95rem}
+.services-cta a{color:var(--accent-ink);font-weight:600}
