@@ -17,6 +17,7 @@
 <meta property="og:image:alt" content="Hisham Hasabo, Flutter developer in Mansoura, Egypt">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://hishamhasabo17.github.io/portfolio/">
+<link rel="preload" as="image" href="photo.jpg" fetchpriority="high">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Hisham Hasabo","jobTitle":"Flutter Developer","email":"mailto:hishamhasabo17@gmail.com","url":"https://hishamhasabo17.github.io/portfolio/","sameAs":["https://github.com/hishamhasabo17","https://www.linkedin.com/in/hishamhasabodev/"]}
 </script>
@@ -45,6 +46,7 @@
       <span class="brand-name">Hisham Hasabo</span>
     </a>
     <nav class="nav" aria-label="Sections">
+      <span class="nav-pill" aria-hidden="true"></span>
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -57,58 +59,62 @@
       <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.6 8.6 0 1 0 10.4 10.4z"/></svg>
     </button>
   </div>
+  <span class="head-progress" aria-hidden="true"></span>
 </header>
 
 <main id="main">
 
   <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span></div>
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow mono">Flutter developer · Mansoura, Egypt</p>
-        <h1>Flutter apps that hold up outside the demo.</h1>
-        <p class="hero-lede">I'm Hisham, a fourth-year computer engineering student. I build Android and iOS apps with real API calls, state you can follow, and interfaces that work in Arabic and English.</p>
-        <p class="status"><span class="dot" aria-hidden="true"></span>Open to junior roles and internships</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="#work">See the work</a>
+        <p class="eyebrow mono" data-hero="1"><span class="eyebrow-line" aria-hidden="true"></span>Flutter developer · Mansoura, Egypt</p>
+        <h1 data-split data-hero="2">Flutter apps that hold up outside the demo.</h1>
+        <p class="hero-lede" data-hero="3">I'm Hisham, a fourth-year computer engineering student. I build Android and iOS apps with real API calls, state you can follow, and interfaces that work in Arabic and English.</p>
+        <p class="status" data-hero="4"><span class="dot" aria-hidden="true"></span>Open to junior roles and internships</p>
+        <div class="hero-actions" data-hero="5">
+          <a class="btn btn-solid" href="#work"><span>See the work</span></a>
           <a class="btn btn-ghost" href="mailto:hishamhasabo17@gmail.com">Email me</a>
           <a class="btn btn-ghost" href="Hisham_Hasabo_CV.pdf" download>Download CV</a>
         </div>
       </div>
 
-      <figure class="hero-figure">
-        <div class="photo-frame">
-          <img src="photo.jpg" alt="Hisham Hasabo" width="900" height="1125" fetchpriority="high" decoding="async">
+      <figure class="hero-figure" data-hero="6">
+        <div class="photo-frame" data-tilt>
+          <div class="photo-media"><img src="photo.jpg" alt="Hisham Hasabo" width="900" height="1125" fetchpriority="high" decoding="async"></div>
+          <span class="photo-sheen" aria-hidden="true"></span>
         </div>
         <figcaption class="mono">Flutter · Dart · Supabase · Firebase</figcaption>
       </figure>
     </div>
 
     <div class="wrap">
-      <dl class="stats">
-        <div class="stat"><dt class="mono">Flutter projects</dt><dd>5</dd></div>
-        <div class="stat"><dt class="mono">Storey tests</dt><dd>92<span>passing</span></dd></div>
-        <div class="stat"><dt class="mono">ITI Flutter training</dt><dd>120<span>hours</span></dd></div>
-        <div class="stat"><dt class="mono">Interfaces</dt><dd>AR<span>+ EN</span></dd></div>
+      <dl class="stats" data-stagger>
+        <div class="stat" data-rv><dt class="mono">Flutter projects</dt><dd><span class="num" data-count="5">5</span></dd></div>
+        <div class="stat" data-rv><dt class="mono">Storey tests</dt><dd><span class="num" data-count="92">92</span><span>passing</span></dd></div>
+        <div class="stat" data-rv><dt class="mono">ITI Flutter training</dt><dd><span class="num" data-count="120">120</span><span>hours</span></dd></div>
+        <div class="stat" data-rv><dt class="mono">Interfaces</dt><dd>AR<span>+ EN</span></dd></div>
       </dl>
     </div>
   </section>
 
-  <div class="strip" aria-hidden="true">
-    <div class="wrap strip-inner mono">
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track mono">
+      <span>Flutter</span><span>Dart</span><span>Bloc / Cubit</span><span>REST APIs</span><span>Supabase</span><span>Firebase</span><span>Stripe</span><span>Git</span>
       <span>Flutter</span><span>Dart</span><span>Bloc / Cubit</span><span>REST APIs</span><span>Supabase</span><span>Firebase</span><span>Stripe</span><span>Git</span>
     </div>
   </div>
 
   <section class="section" id="work">
     <div class="wrap">
-      <header class="section-head reveal">
-        <p class="label mono">Selected work</p>
-        <h2>Five Flutter projects: solo builds, team work, and two still in progress.</h2>
+      <header class="section-head" data-rv>
+        <p class="label mono"><span class="label-num">01</span>Selected work</p>
+        <h2 data-split>Five Flutter projects: solo builds, team work, and two still in progress.</h2>
       </header>
 
       <div class="projects">
 
-        <article class="card card-wide reveal">
+        <article class="card card-wide" data-rv="card" data-spot>
           <div class="card-lead">
             <div class="card-top">
               <p class="card-index mono">01</p>
@@ -136,7 +142,7 @@
           </ul>
         </article>
 
-        <article class="card reveal">
+        <article class="card" data-rv="card" data-spot>
           <div class="card-top">
             <p class="card-index mono">02</p>
             <p class="tag">Team of 7 · NTI graduation project</p>
@@ -152,7 +158,7 @@
           </div>
         </article>
 
-        <article class="card reveal">
+        <article class="card" data-rv="card" data-spot>
           <div class="card-top">
             <p class="card-index mono">03</p>
             <p class="tag">Solo practice project</p>
@@ -172,7 +178,7 @@
           </div>
         </article>
 
-        <article class="card reveal">
+        <article class="card" data-rv="card" data-spot>
           <div class="card-top">
             <p class="card-index mono">04</p>
             <p class="tag">In development</p>
@@ -191,7 +197,7 @@
           </div>
         </article>
 
-        <article class="card reveal">
+        <article class="card" data-rv="card" data-spot>
           <div class="card-top">
             <p class="card-index mono">05</p>
             <p class="tag">DEPI team project</p>
@@ -218,22 +224,22 @@
 
   <section class="section section-alt" id="about">
     <div class="wrap about-grid">
-      <div class="about-head reveal">
-        <p class="label mono">About</p>
-        <h2>I care about the part after the demo.</h2>
+      <div class="about-head">
+        <p class="label mono" data-rv><span class="label-num">02</span>About</p>
+        <h2 data-split>I care about the part after the demo.</h2>
       </div>
-      <div class="about-body reveal">
-        <p>I'm Hisham Hasabo (Hisham Mahmoud Elsayed), a Flutter developer in Mansoura, Egypt, and a fourth-year computer engineering student.</p>
-        <p>I learned Flutter in three programs: ITI's 120-hour cross-platform mobile track, NTI's freelancing track, and DEPI's mobile development training. Then I kept building until the apps had logins, payments, tests and two languages.</p>
-        <p>What I care about is the unglamorous part. Where the loading state lives. What the screen does when the API fails. Whether the Arabic layout breaks the button. That is what separates an app someone can use from a demo that only runs on the developer's phone.</p>
-        <p>Right now I'm looking for a junior Flutter role or an internship, on a real codebase with code review. I take freelance work too.</p>
-        <ul class="facts">
-          <li><span class="mono">Based in</span>Mansoura, Egypt</li>
-          <li><span class="mono">Languages</span>Arabic and English</li>
-          <li><span class="mono">Studying</span>Computer engineering, fourth year</li>
-          <li><span class="mono">Graduating</span>2027 (expected)</li>
-          <li><span class="mono">Open to</span>On-site, hybrid or remote</li>
-          <li><span class="mono">Email</span>hishamhasabo17@gmail.com</li>
+      <div class="about-body" data-stagger>
+        <p data-rv>I'm Hisham Hasabo (Hisham Mahmoud Elsayed), a Flutter developer in Mansoura, Egypt, and a fourth-year computer engineering student.</p>
+        <p data-rv>I learned Flutter in three programs: ITI's 120-hour cross-platform mobile track, NTI's freelancing track, and DEPI's mobile development training. Then I kept building until the apps had logins, payments, tests and two languages.</p>
+        <p data-rv>What I care about is the unglamorous part. Where the loading state lives. What the screen does when the API fails. Whether the Arabic layout breaks the button. That is what separates an app someone can use from a demo that only runs on the developer's phone.</p>
+        <p data-rv>Right now I'm looking for a junior Flutter role or an internship, on a real codebase with code review. I take freelance work too.</p>
+        <ul class="facts" data-stagger>
+          <li data-rv><span class="mono">Based in</span>Mansoura, Egypt</li>
+          <li data-rv><span class="mono">Languages</span>Arabic and English</li>
+          <li data-rv><span class="mono">Studying</span>Computer engineering, fourth year</li>
+          <li data-rv><span class="mono">Graduating</span>2027 (expected)</li>
+          <li data-rv><span class="mono">Open to</span>On-site, hybrid or remote</li>
+          <li data-rv><span class="mono">Email</span>hishamhasabo17@gmail.com</li>
         </ul>
       </div>
     </div>
@@ -241,24 +247,24 @@
 
   <section class="section" id="skills">
     <div class="wrap">
-      <header class="section-head reveal">
-        <p class="label mono">Skills</p>
-        <h2>What I work with, day to day.</h2>
+      <header class="section-head" data-rv>
+        <p class="label mono"><span class="label-num">03</span>Skills</p>
+        <h2 data-split>What I work with, day to day.</h2>
       </header>
-      <div class="skills-grid">
-        <div class="skill-group reveal">
+      <div class="skills-grid" data-stagger>
+        <div class="skill-group" data-rv="card">
           <h3 class="mono">Language and framework</h3>
           <ul class="chips chips-lg"><li>Flutter</li><li>Dart</li><li>Android</li><li>iOS</li></ul>
         </div>
-        <div class="skill-group reveal">
+        <div class="skill-group" data-rv="card">
           <h3 class="mono">State and architecture</h3>
           <ul class="chips chips-lg"><li>Bloc / Cubit</li><li>Riverpod</li><li>MVVM</li><li>get_it</li><li>GoRouter</li><li>Feature-first structure</li></ul>
         </div>
-        <div class="skill-group reveal">
+        <div class="skill-group" data-rv="card">
           <h3 class="mono">Backend and data</h3>
           <ul class="chips chips-lg"><li>REST APIs</li><li>Dio</li><li>Supabase</li><li>Firebase</li><li>PostgreSQL</li><li>Edge Functions</li><li>Row-level security</li><li>Stripe</li><li>SharedPreferences</li></ul>
         </div>
-        <div class="skill-group reveal">
+        <div class="skill-group" data-rv="card">
           <h3 class="mono">Quality and tools</h3>
           <ul class="chips chips-lg"><li>Unit testing</li><li>Widget testing</li><li>Git</li><li>GitHub</li><li>Figma</li><li>RTL and Arabic UI</li><li>intl localization</li></ul>
         </div>
@@ -268,13 +274,13 @@
 
   <section class="section section-alt" id="education">
     <div class="wrap">
-      <header class="section-head reveal">
-        <p class="label mono">Education and training</p>
-        <h2>Where the Flutter came from.</h2>
+      <header class="section-head" data-rv>
+        <p class="label mono"><span class="label-num">04</span>Education and training</p>
+        <h2 data-split>Where the Flutter came from.</h2>
       </header>
 
-      <ol class="timeline">
-        <li class="reveal">
+      <ol class="timeline" data-timeline>
+        <li data-rv>
           <p class="when mono">2022 – 2027<span>expected</span></p>
           <div class="what">
             <h3>BSc Computer Engineering</h3>
@@ -282,7 +288,7 @@
             <p>Computer engineering. Fourth year now.</p>
           </div>
         </li>
-        <li class="reveal">
+        <li data-rv>
           <p class="when mono">Jul – Aug 2026</p>
           <div class="what">
             <h3>Cross-platform mobile apps with Flutter</h3>
@@ -290,7 +296,7 @@
             <p>UI, object-oriented Dart, navigation, reusable widgets and app architecture. Certificate earned.</p>
           </div>
         </li>
-        <li class="reveal">
+        <li data-rv>
           <p class="when mono">Jul – Dec 2026</p>
           <div class="what">
             <h3>Mobile application development trainee</h3>
@@ -298,7 +304,7 @@
             <p>Hands-on Dart and Flutter work through practical projects.</p>
           </div>
         </li>
-        <li class="reveal">
+        <li data-rv>
           <p class="when mono">Oct – Nov 2026</p>
           <div class="what">
             <h3>Flutter freelancing track</h3>
@@ -312,62 +318,62 @@
 
   <section class="section" id="freelance">
     <div class="wrap">
-      <header class="section-head reveal">
-        <p class="label mono">Freelance</p>
-        <h2>What I take on.</h2>
+      <header class="section-head" data-rv>
+        <p class="label mono"><span class="label-num">05</span>Freelance</p>
+        <h2 data-split>What I take on.</h2>
       </header>
-      <div class="services">
-        <article class="service reveal">
+      <div class="services" data-stagger>
+        <article class="service" data-rv="card">
           <p class="card-index mono">01</p>
           <h3>Full Flutter app</h3>
           <p>From your design or your idea to a working Android and iOS app, with Firebase, a REST API or Supabase behind it.</p>
         </article>
-        <article class="service reveal">
+        <article class="service" data-rv="card">
           <p class="card-index mono">02</p>
           <h3>Firebase sign-in and accounts</h3>
           <p>Email and Google sign-in, account screens and the rules behind them, added to a Flutter app that already exists.</p>
         </article>
-        <article class="service reveal">
+        <article class="service" data-rv="card">
           <p class="card-index mono">03</p>
           <h3>Supabase integration</h3>
           <p>Auth, Postgres tables, policies and file storage, connected to your Flutter screens.</p>
         </article>
-        <article class="service reveal">
+        <article class="service" data-rv="card">
           <p class="card-index mono">04</p>
           <h3>Flutter bug fixing</h3>
           <p>An app that crashes, hangs or misbehaves, tracked to the cause and fixed, with a short note on what went wrong.</p>
         </article>
       </div>
-      <p class="services-cta">How it works: message me, we scope the work, I build it, and you get a clean handover. Start on <a href="https://www.upwork.com/freelancers/~01630edf268dbb6383" target="_blank" rel="noopener noreferrer">Upwork</a> or <a href="https://wa.me/201014525311" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p>
+      <p class="services-cta" data-rv>How it works: message me, we scope the work, I build it, and you get a clean handover. Start on <a href="https://www.upwork.com/freelancers/~01630edf268dbb6383" target="_blank" rel="noopener noreferrer">Upwork</a> or <a href="https://wa.me/201014525311" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p>
     </div>
   </section>
 
   <section class="section contact" id="contact">
     <div class="wrap">
-      <div class="contact-inner reveal">
-        <p class="label mono">Contact</p>
-        <h2>Let's talk about your app.</h2>
-        <p class="contact-lede">Email or WhatsApp both reach me, in Arabic or English. I answer within a day.</p>
-        <div class="contact-mail">
+      <div class="contact-inner">
+        <p class="label mono" data-rv><span class="label-num">06</span>Contact</p>
+        <h2 data-split>Let's talk about your app.</h2>
+        <p class="contact-lede" data-rv>Email or WhatsApp both reach me, in Arabic or English. I answer within a day.</p>
+        <div class="contact-mail" data-rv>
           <a class="mail" href="mailto:hishamhasabo17@gmail.com">hishamhasabo17@gmail.com</a>
           <button class="copy" type="button" data-copy="hishamhasabo17@gmail.com">Copy</button>
         </div>
         <p class="copy-note mono" role="status" aria-live="polite"></p>
-        <ul class="reach">
-          <li>
+        <ul class="reach" data-stagger>
+          <li data-rv>
             <span class="mono">Phone</span>
             <a href="tel:+201014525311">+20 101 452 5311</a>
           </li>
-          <li>
+          <li data-rv>
             <span class="mono">WhatsApp</span>
             <a href="https://wa.me/201014525311" target="_blank" rel="noopener noreferrer">Message me<span aria-hidden="true">↗</span></a>
           </li>
         </ul>
-        <ul class="socials">
-          <li><a href="https://www.linkedin.com/in/hishamhasabodev/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/hishamhasabo17" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.upwork.com/freelancers/~01630edf268dbb6383" target="_blank" rel="noopener noreferrer">Upwork<span aria-hidden="true">↗</span></a></li>
-          <li><a href="Hisham_Hasabo_CV.pdf" download>Download CV<span aria-hidden="true">↓</span></a></li>
+        <ul class="socials" data-stagger>
+          <li data-rv><a href="https://www.linkedin.com/in/hishamhasabodev/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true">↗</span></a></li>
+          <li data-rv><a href="https://github.com/hishamhasabo17" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true">↗</span></a></li>
+          <li data-rv><a href="https://www.upwork.com/freelancers/~01630edf268dbb6383" target="_blank" rel="noopener noreferrer">Upwork<span aria-hidden="true">↗</span></a></li>
+          <li data-rv><a href="Hisham_Hasabo_CV.pdf" download>Download CV<span aria-hidden="true">↓</span></a></li>
         </ul>
       </div>
     </div>
